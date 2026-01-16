@@ -1,5 +1,5 @@
 from aiogram import Router, types, F
-from keyboards.inline import social_kb, donat_menu_kb
+from keyboards.inline import social_kb, donat_menu_kb, telegram_kp
 import os
 
 from database import get_latest_donat_by_category
@@ -26,6 +26,9 @@ async def _send_latest(message: types.Message, category: str):
 async def menu_social(message: types.Message):
     await message.answer("🌐 Ijtimoiy tarmoqlarimiz:", reply_markup=social_kb())
 
+@router.message(F.text == "Telegram 📱")
+async def telegram_social(message:types.Message):
+    await message.answer("Telegram 📱",reply_markup=telegram_kp())
 
 @router.message(F.text == "🎁 Donat Servis")
 async def menu_donat_service(message: types.Message):
@@ -49,14 +52,14 @@ async def menu_stickers(message: types.Message):
 
 @router.message(F.text == "Tanga🪙-olmos💎 yigʻdirish")
 async def menu_coins_gems(message: types.Message):
-    await message.answer("🪙 Tanga / 💎 Olmos yigʻdirish bo‘limi. Admin bilan bog‘laning.")
+    await _send_latest(message, "tangalar")
 
 
-@router.message(F.text == "Telegram 📱")
+@router.message(F.text == "admin777")
 async def menu_telegram(message: types.Message):
-    await message.answer("📱 Telegram bo‘limi (inline linklarni qo‘shamiz).")
+    await message.answer("📱 @Bahrom777.")
 
 
 @router.message(F.text == "🤖 Bot yaratuvchisi")
 async def menu_creator(message: types.Message):
-    await message.answer("🤖 Bot yaratuvchisi (link qo‘shamiz).")
+    await message.answer("🤖 @toshmirzayevinomjon.")

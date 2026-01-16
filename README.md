@@ -14,3 +14,4 @@ DLS Donat Bot (aiogram 3)
 
 Eslatma: BOT_TOKEN ni hech qachon config.py ichiga yozmang.
 # playdlsuzb_bot
+# playdlsuzb_bot

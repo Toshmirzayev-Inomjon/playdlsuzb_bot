@@ -2,8 +2,14 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 def social_kb():
     return InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="📸 Instagram", url="https://instagram.com")],
-        [InlineKeyboardButton(text="▶️ YouTube", url="https://youtube.com")],
+        [InlineKeyboardButton(text="📸 Instagram", url="https://www.instagram.com/inomjon.lvl/")],
+        [InlineKeyboardButton(text="▶️ YouTube", url="https://youtube.com/@dls_yangiliklari-n5o")],
+    ])
+def telegram_kp():
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="Kanal😎",url="https://t.me/DLS25KANAL")],
+        [InlineKeyboardButton(text="Guruh🎮", url="https://t.me/DLS_RASMIY_GRUPPASI")],
+        [InlineKeyboardButton(text="Akkountla🗝", url="https://t.me/dlsakkountlar")],
     ])
 
 def donat_menu_kb():
@@ -14,6 +20,7 @@ def donat_menu_kb():
         [InlineKeyboardButton(text="🏟 Stadion", callback_data="donat:stadion")],
         [InlineKeyboardButton(text="⚡ Dream Club", callback_data="donat:dream")],
         [InlineKeyboardButton(text="🎟 Sitikerlar", callback_data="donat:stickers")],
+        [InlineKeyboardButton(text="Tanga🪙-olmos💎 yigʻdirish",callback_data="donat:tangalar")]
     ])
 
 def admin_panel_kb():
